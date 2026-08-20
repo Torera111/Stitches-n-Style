@@ -1,43 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Stitches 'n' Style</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="order-box">
-    <h1>Monogram Business Intake System</h1>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">Royal Monograms</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about"></a></li>
+        <li><a href="#services">Design Monogram</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact" class="btn-contact">Contact Us</a></li>
+      </ul>
+    </header>
 
-    <p class="subtitle">Welcome back! Input the customer's walk-in order details below. </p>
 
-  <div class="order-box">
-    <h2>New Embroidery Job</h2>
-    <label>Customer Full Name: </label>
-    <input type="text" placeholder="Enter customer name...">
+    <!--Hero Section-->
 
-    <label>Select Material/ Clothing Type:</label>
-    <select>
-        <option>Agbada Design</option>
-        <option>School/Company Logo</option>
-        <option>Leather Shoe</option>
-        <option>Prayer Mat</option>
-        <option>Cap</option>
-    </select>
+    <section class="hero">
+      <h1 id="top">Custom Embroidery & Monogramming</h1>
+      <p>Elevate your towels, shirts and luxury gifts with bespoke initials.</p>
+      <a href="#customizer" class="btn-primary">Start your design </a>
+    </section>
 
-    <label>Custom Price set by mum(#): </label>
-    <input type="text" placeholder="e.g 5000">
-
-    <div class="fee-alert">
-        <p class="alert-title">First Sample Rule Applied</p>
-        <p>An initial setup fee of <strong>#1500</strong></p>
-    </div>
-
-    <label>Expected Collection/Pickup Day: </label>
-    <input type="text"  id="pickup" name="pickup" placeholder="e.g Next Tuesday">
-    <button type="submit">Send Job to Machine</button>
-  </div>
     
-</body>
+    <a href="#top"
+      ><div class="fixed"><span>^</span></div></a>
+
+    <!-- SECTION 1: LISTS (Monogram Features & Options) -->
+    <section class="features-section">
+      <h2>Why choose Our Monograms</h2>
+      <ul class="monogram-features">
+        <li>High-density precision thread stitching</li>
+        <li>Custom font selections (Script, Serif, Block)</li>
+        <li>Water-resistant embroidery for bath towels</li>
+        <li>Metallic gold and silver thread options</li>
+      </ul>
+    </section>
+
+    <section class="orders-section">
+      <h2>Recent Monogram Orders</h2>
+      <p>Admin Order Log(Powered by css tables)</p>
+
+      <table class="order-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Customer Name</th>
+            <th>Item</th>
+            <th>Initials</th>
+            <th>Thread Color</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1001</td>
+            <td>Amina Yusuf</td>
+            <td>Bath Towel Set</td>
+            <td>AYM</td>
+            <td>Matallic Gold</td>
+            <td><span class="status-badge pending">Pending</span></td>
+          </tr>
+
+          <tr>
+            <td>#1002</td>
+            <td>David Oknkwo</td>
+            <td>Polo Shirt</td>
+            <td><strong>DO</strong></td>
+            <td>Royal Navy</td>
+            <td><span class="status-badge completed">Completed</span></td>
+          </tr>
+          <tr>
+            <td>#1003</td>
+            <td>Sarah Cole</td>
+            <td>Luxury Silk Robe</td>
+            <td><strong>SMC</strong></td>
+            <td>Rose Gold</td>
+            <td><span class="status-badge processing">In Stitching</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </body>
 </html>
